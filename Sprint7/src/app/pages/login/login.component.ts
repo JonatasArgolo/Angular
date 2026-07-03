@@ -7,5 +7,7 @@ import { LoginFormComponent } from "../../components/login-form/login-form.compo
   styleUrl: './login.component.css'
 })
 export class LoginComponent {
-
+  ngOnInit() {
+    sessionStorage.clear();
+  }
 }
