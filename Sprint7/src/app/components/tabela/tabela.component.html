@@ -1,0 +1,27 @@
+<table>
+        <thead>
+            <tr>
+                <th>VIN</th>
+                <th>ODOMETRO</th>
+                <th>NIVEL DE COMBUSTIVEL</th>
+                <th>STATUS</th>
+                <th>LAT</th>
+                <th>LONG</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>
+                    <div class="search-inline">
+                      <input type="text" placeholder="{{ vin }}" value="{{ vin }}" (input)="vin = $any($event.target).value">
+                      <button id="search-button" (click)="getVin()">Search</button>
+                    </div>
+                </td>
+                <td data-label="ODOMETRO">{{ VinSelect?.odometro }}</td>
+                <td data-label="NIVEL DE COMBUSTIVEL">{{ VinSelect?.nivelCombustivel }}%</td>
+                <td data-label="STATUS">{{ VinSelect?.status }}</td>
+                <td data-label="LAT">{{ VinSelect?.lat }}</td>
+                <td data-label="LONG">{{ VinSelect?.long }}</td>
+            </tr>
+        </tbody>
+    </table>
